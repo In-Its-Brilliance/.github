@@ -10,9 +10,11 @@ Aimed at wide possibilities for server-side extensibility and customization.
 - [brilliance-network](https://github.com/In-Its-Brilliance/brilliance-network) - Network code for client and server parts.
 - [brilliance-physics](https://github.com/In-Its-Brilliance/brilliance-physics) - Physics code for client and server parts.
 
-## Screenshots
+[![In Its Brilliance - Gameplay](https://img.youtube.com/vi/6On3cMmwGng/maxresdefault.jpg)](https://www.youtube.com/watch?v=6On3cMmwGng)
 
-<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20250116_100456.png?raw=true"/></div>
-<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20250116_100547.png?raw=true"/></div>
-<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20250116_101039.png?raw=true"/></div>
-<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20250116_101059.png?raw=true"/></div>
+[![In Its Brilliance - Gameplay](https://img.youtube.com/vi/dO4x_fqj4yo/maxresdefault.jpg)](https://www.youtube.com/watch?v=dO4x_fqj4yo)
+
+<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20260220_123701_compressed.jpg?raw=true"/></div>
+<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20260224_164011_compressed.jpg?raw=true"/></div>
+<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20260224_164250_compressed.jpg?raw=true"/></div>
+<div align="center"><img src="https://github.com/In-Its-Brilliance/.github/blob/main/screenshots/Screenshot_20260224_173649_compressed.jpg?raw=true"/></div>
